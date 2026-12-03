@@ -212,6 +212,8 @@ h3 { font-size: 1.4rem; font-weight: 700; }
 .tb-help a { color: var(--paint); font-weight: 600; }
 
 /* Trust */
+.history-photo { margin: 20px 0 0; border-radius: 14px; overflow: hidden; background: #1B1E22; box-shadow: 0 10px 28px rgba(0, 0, 0, .18); }
+.history-photo img { display: block; width: 100%; height: auto; aspect-ratio: 1170 / 762; object-fit: cover; }
 .police { margin-top: 24px; padding: 18px 20px; border-radius: 14px; background: var(--ink); color: #fff; }
 .police strong { display: block; font: 800 clamp(1.6rem, 2.8vw, 2.1rem)/1.1 var(--display); margin-bottom: 8px; }
 .police p { color: #C9CED3; }
